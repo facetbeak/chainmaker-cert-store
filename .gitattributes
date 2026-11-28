@@ -8,3 +8,11 @@
 *.ts text eol=lf
 *.css text eol=lf
 *.ico binary
+
+*.ts linguist-language=TypeScript
+*.tsx linguist-language=TypeScript
+*.vue linguist-language=Vue
+
+*.ts linguist-detectable=true
+*.tsx linguist-detectable=true
+*.vue linguist-detectable=true
