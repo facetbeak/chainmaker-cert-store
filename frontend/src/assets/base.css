@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  --page-bg: #f6f7f9;
+  --surface: #fff;
+  --text: #172640;
+  --muted: #607087;
+  --border: #dce3ec;
+  --accent: #245cbd;
+  --accent-soft: #eaf0fb;
+  --hero-bg: #edf2fa;
+  --el-color-primary: #245cbd;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --page-bg: #101722;
+  --surface: #182231;
+  --text: #e2eaf6;
+  --muted: #a5b5cc;
+  --border: #304057;
+  --accent: #96baff;
+  --accent-soft: #233959;
+  --hero-bg: #1b2b42;
+  --el-color-primary: #96baff;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body { margin: 0; min-width: 320px; background: var(--page-bg); color: var(--text); line-height: 1.65; }
+h1, h2, h3, p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+button, select { font: inherit; }
+a, button, select { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+::selection { background: var(--accent-soft); color: var(--text); }
+
